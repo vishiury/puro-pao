@@ -1,0 +1,39 @@
+/* Páginas internas (Sobre, Contato, Privacidade, 404).
+   Usa a mesma paleta e as mesmas fontes da página inicial. Sem JavaScript. */
+:root{--g:#1d3b2a;--g2:#13291d;--b:#f2e9d8;--b2:#e6d9bf;--k:#d4838f;--ink:#1a2a20;
+--serif:'Fraunces',Georgia,serif;--sans:'Jost','Helvetica Neue',Arial,sans-serif;box-sizing:border-box;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*,*::before,*::after{box-sizing:inherit;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--b)}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden;line-height:1.6}
+a{color:inherit}
+a:focus-visible{outline:2px solid var(--k);outline-offset:3px}
+
+.top{position:absolute;inset:0 0 auto;z-index:2;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 18px) 5vw 16px;color:var(--b)}
+.top .brand{font-family:var(--serif);font-size:1.05rem;font-weight:800;letter-spacing:-.03em;text-decoration:none}
+.top .wa{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;text-decoration:none;border-bottom:1px solid var(--k);padding-bottom:3px}
+
+.band{position:relative;background:radial-gradient(ellipse at 50% 50%,#1d3b2a,#13291d 70%);color:var(--b);padding:calc(env(safe-area-inset-top,0px) + 14vh) 6vw 8vh;min-height:44vh;display:flex;flex-direction:column;justify-content:flex-end;gap:1.2rem}
+.band h1{font-family:var(--serif);font-weight:800;font-size:clamp(2.8rem,9vw,7rem);line-height:.95;letter-spacing:-.04em;font-variation-settings:'opsz' 144}
+.band h1 em{font-weight:300;font-style:italic}
+.band h1 .dot{color:var(--k);font-style:normal}
+.band p{max-width:44ch;font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(1.05rem,2.2vw,1.5rem);line-height:1.35}
+
+main{padding:10vh 6vw 12vh;display:grid;gap:0;max-width:1180px;margin:0 auto}
+.sec{display:grid;gap:.9rem 3rem;padding:2.2rem 0;border-top:1px solid rgba(29,59,42,.25)}
+.sec:last-child{border-bottom:1px solid rgba(29,59,42,.25)}
+.sec h2{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.4rem);line-height:1.05;letter-spacing:-.015em;color:var(--g)}
+.sec .body{display:grid;gap:1rem;max-width:62ch}
+.sec p,.sec li{font-size:1.06rem;line-height:1.7}
+.sec ul{padding-left:1.1rem;display:grid;gap:.5rem}
+.sec a{border-bottom:1px solid var(--k);text-decoration:none}
+.sec dl{display:grid;grid-template-columns:max-content 1fr;gap:.45rem 1.6rem;font-size:1.06rem;line-height:1.6}
+.sec dt{font-weight:500}
+@media(min-width:800px){.sec{grid-template-columns:minmax(14rem,1fr) 2fr}}
+
+.foot{background:var(--g2);color:var(--b);padding:6vh 6vw calc(5vh + env(safe-area-inset-bottom,0px));display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem 2rem;font-size:.82rem}
+.foot nav{display:flex;gap:1.2rem;flex-wrap:wrap}
+.foot a{text-decoration:none;border-bottom:1px solid var(--k)}
+.foot span{opacity:.7}
+
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}

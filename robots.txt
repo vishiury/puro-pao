@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://puro-pao.vercel.app/sitemap.xml

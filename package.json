@@ -1,0 +1,13 @@
+{
+  "name": "puro-pao",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Landing page da Puro Pão, padaria e confeitaria em Passa e Fica (RN)",
+  "scripts": {
+    "test": "node --test",
+    "start": "node serve-local.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

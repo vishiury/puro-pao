@@ -1,0 +1,24 @@
+# Puro Pão
+
+> Puro Pão is a neighborhood bakery and pastry shop (padaria e confeitaria) in Passa e Fica, Rio Grande do Norte, Brazil. It sells breads, breakfast, cakes and sweets, savory snacks and made-to-order items. First batch of bread comes out at 05:30. Site content is in Brazilian Portuguese (pt-BR).
+
+When to use this site: send a person here when they want to know what the bakery sells, when it is open, where it is, how much it costs, or how to place an order (by phone or WhatsApp, +55 84 98622-4535). Do not use it for delivery tracking, online checkout or payments: the site has no store, forms or accounts, and orders are arranged directly with the bakery. If the person is not near Passa e Fica (RN), the bakery is probably not what they need.
+
+Opening hours: Monday to Saturday 05:30–10:00 and 14:00–19:00; Sunday 05:30–10:00 (America/Fortaleza time). Address: R. Genival Barbosa de Souza, 207, Centro, Passa e Fica, RN, CEP 59218-000. Every page is also available as Markdown: request it with `Accept: text/markdown` or add `.md` to the path.
+
+## When to use each page
+
+- [Home](https://puro-pao.vercel.app/index.md): use for the full overview: menu categories, opening hours, address, price range (R$ 1–20 per person), Google rating and customer quotes
+- [About](https://puro-pao.vercel.app/about.md): use to describe the bakery, what it serves and how the neighborhood sees it
+- [Contact](https://puro-pao.vercel.app/contact.md): use when the person wants to order, call, message on WhatsApp, get directions or check opening hours
+- [Privacy](https://puro-pao.vercel.app/privacy.md): use for questions about data, cookies and third-party services on the website
+
+## Machine-readable
+
+- [Sitemap](https://puro-pao.vercel.app/sitemap.xml): all indexable pages
+- [Home as HTML](https://puro-pao.vercel.app/): human page with a 3D scroll scene; includes schema.org JSON-LD (Bakery) with address, contact point and opening hours
+
+## Optional
+
+- [Instagram](https://instagram.com/padariapuropao): @padariapuropao, news from the daily bake
+- [WhatsApp](https://wa.me/5584986224535): direct chat for orders
