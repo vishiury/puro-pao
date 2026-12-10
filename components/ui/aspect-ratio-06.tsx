@@ -72,7 +72,7 @@ export const ProductCardAspectRatio: React.FC<ProductCardAspectRatioProps> = ({
             className="absolute right-2.5 top-2.5 gap-1 bg-forest-deep/90 text-cream backdrop-blur-sm"
           >
             <Check className="h-3 w-3 text-rose" aria-hidden="true" />
-            {quantity} {quantity === 1 ? "no cesto" : "no cesto"}
+            {quantity} no cesto
           </Badge>
         )}
       </AspectRatio>
