@@ -3,6 +3,7 @@ const { spawn } = require('node:child_process');
 const fs = require('node:fs');
 const path = require('node:path');
 const { after, before, test } = require('node:test');
+const { PATH_GATE, ACCEPT_GATE } = require('../lib/pages.cjs');
 
 const root = path.resolve(__dirname, '..');
 let serverProcess;
@@ -76,7 +77,7 @@ test('homepage exposes meaningful, progressively enhanced HTML and complete meta
   assert.ok(visibleText(html).length >= 500, 'homepage must expose at least 500 characters before JavaScript runs');
   assert.match(html, /<html\s+lang="pt-BR"/i);
   assert.match(html, /<link\s+rel="canonical"\s+href="https:\/\/puro-pao\.vercel\.app\/"/i);
-  assert.match(html, /<meta\s+property="og:image"\s+content="https:\/\/puro-pao\.vercel\.app\/og-image\.png"/i);
+  assert.match(html, /<meta\s+property="og:image"\s+content="https:\/\/puro-pao\.vercel\.app\/assets\/og-image\.png"/i);
   assert.match(html, /<meta\s+property="og:type"\s+content="website"/i);
   assert.match(html, /Padaria Artesanal/i);
 
@@ -180,13 +181,24 @@ test('Vercel routing negotiates only Markdown requests and leaves the model asse
   const config = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
   assert.equal(config.cleanUrls, true);
   assert.equal(config.headers.find((rule) => rule.source === '/')?.headers.find((header) => header.key.toLowerCase() === 'vary')?.value, 'Accept');
-  assert.equal(config.routes[0].src, '/');
-  assert.equal(config.routes[0].has[0].key.toLowerCase(), 'accept');
-  assert.match(config.routes[0].has[0].value, /text\/markdown/);
-  assert.equal(config.routes[1].handle, 'filesystem');
-  assert.equal(config.routes[2].has[0].key.toLowerCase(), 'accept');
-  assert.match(config.routes[2].dest, /^\/api\/markdown\?path=/);
-  assert.equal(config.routes[3].status, 404);
+
+  assert.equal(config.routes.length, 1);
+  const [route] = config.routes;
+  assert.equal(route.src, PATH_GATE);
+  assert.deepEqual(route.methods, ['GET', 'HEAD']);
+  assert.equal(route.has[0].key.toLowerCase(), 'accept');
+  assert.equal(route.has[0].value, ACCEPT_GATE);
+  assert.equal(route.dest, '/api/negotiate?p=$1');
+
+  const src = new RegExp(route.src);
+  const accept = new RegExp('^' + route.has[0].value + '$');
+  const gated = (pagePath, acceptHeader) => src.test(pagePath) && accept.test(acceptHeader);
+  const markdown = 'text/markdown, text/html;q=0.9, */*;q=0.8';
+  for (const pagePath of ['/', '/about', '/contact', '/privacy']) assert.ok(gated(pagePath, markdown), pagePath);
+  for (const asset of ['/index.md', '/assets/og-image.png', '/assets/models/bread.glb', '/api/negotiate', '/_vercel/insights/script.js']) {
+    assert.ok(!gated(asset, markdown), asset);
+  }
+  assert.ok(!gated('/', 'text/html'));
 
   const html = fs.readFileSync(path.join(root, 'index.html'), 'utf8');
   for (const model of ['bread.glb', 'rmit_wheat_spin.glb', 'flour_aridll.glb']) {

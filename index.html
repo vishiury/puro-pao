@@ -43,11 +43,12 @@
   "description": "Padaria e confeitaria de bairro em Passa e Fica (RN). Pães, café da manhã, bolos e salgados. Primeira fornada às 05:30. Encomendas pelo WhatsApp.",
   "url": "https://puro-pao.vercel.app/",
   "image": "https://puro-pao.vercel.app/assets/og-image.png",
-  "telephone": "+55 84 98622-4535",
+  "telephone": "+5584986224535",
   "priceRange": "R$ 1–20",
   "keywords": "padaria, pães, confeitaria, café da manhã, bolos, salgados, encomendas, Passa e Fica",
   "knowsAbout": [
     "padaria",
+    "Padaria artesanal",
     "pães",
     "confeitaria",
     "café da manhã",
@@ -66,7 +67,7 @@
   },
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+55 84 98622-4535",
+    "telephone": "+5584986224535",
     "contactType": "customer service",
     "areaServed": "BR",
     "availableLanguage": [
@@ -154,7 +155,7 @@
           "@type": "Service",
           "name": "Encomendas",
           "serviceType": "Encomendas de pães, bolos e salgados",
-          "description": "Combine o seu pedido por telefone ou WhatsApp."
+          "description": "Monte o pedido no site e envie pelo WhatsApp, ou combine por telefone."
         }
       }
     ]
@@ -164,17 +165,17 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,700;0,9..144,800;1,9..144,300&family=Jost:wght@300;400;500&display=swap">
 <style>
-:root{--g:#1d3b2a;--g2:#13291d;--b:#f2e9d8;--b2:#e6d9bf;--k:#d4838f;--ink:#1a2a20;
+:root{--g:#1d3b2a;--g2:#13291d;--b:#f2e9d8;--b2:#e6d9bf;--k:#d4838f;--k-ink:#9b3e55;--ink:#1a2a20;
 --serif:'Fraunces',Georgia,serif;--sans:'Jost','Helvetica Neue',Arial,sans-serif;box-sizing:border-box;
 padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 *,*::before,*::after{box-sizing:inherit;margin:0}
-html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--b)}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 64px);background:var(--b)}
 body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 18px) 5vw 16px;transition:color .4s,background .4s;color:var(--g)}
-.nav[data-t=d]{color:var(--b)}
+.nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 18px) 5vw 16px;transition:color .4s,background .4s;color:var(--g);background:var(--b)}
+.nav[data-t=d]{color:var(--b);background:var(--g2)}
 .nav b{font-family:'Fraunces',serif;font-size:1.05rem;font-weight:800;letter-spacing:-.03em}
-.nav a.c{font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--k);padding-bottom:3px}
+.nav a.c{white-space:nowrap;font-size:.74rem;letter-spacing:.2em;text-transform:uppercase;font-weight:500;border-bottom:1px solid var(--k);padding-bottom:3px}
 .bar{position:fixed;left:0;top:0;height:2px;width:0;background:var(--k);z-index:30}
 .scene{position:relative}
 .pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
@@ -198,8 +199,8 @@ a{color:inherit;text-decoration:none}
 #hero .meta p{max-width:26ch;line-height:1.5}
 #hero .meta .st{font-family:var(--serif);font-size:1.5rem;font-weight:300;text-align:right;line-height:1.2}
 #hero .meta .st small{display:block;font-family:var(--sans);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase;margin-bottom:.4rem;color:var(--g)}
-#hero .pin{display:block;padding:0;opacity:1;background:radial-gradient(ellipse at 50% 50%,#1d3b2a,#13291d 70%)}
-#bread .pin{background:radial-gradient(ellipse at 50% 50%,#1d3b2a,#13291d 70%)}
+#hero .pin{display:block;padding:0;opacity:1;background:radial-gradient(ellipse at 50% 42%,#4a3421,#243b2b 52%,#13291d 82%)}
+#bread .pin{background:radial-gradient(ellipse at 50% 42%,#4a3421,#243b2b 52%,#13291d 82%)}
 .door{position:absolute;left:0;right:0;height:50%;overflow:hidden;background:var(--b);display:flex;justify-content:center;color:var(--g);will-change:transform}
 .door.t{top:0;align-items:flex-end;transform:translateY(calc(-101% * clamp(0,calc((var(--p) - .05)/.4),1)))}
 .door.b{bottom:0;align-items:flex-start;transform:translateY(calc(101% * clamp(0,calc((var(--p) - .05)/.4),1)))}
@@ -214,19 +215,17 @@ a{color:inherit;text-decoration:none}
 
 
 
-.inh{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:6vh;padding:calc(env(safe-area-inset-top,0px) + 80px) 6vw 4vh;color:var(--b);opacity:clamp(0,calc((1 - var(--p))/.12),1)}
-.hl{font-family:var(--serif);font-weight:300;font-size:clamp(2rem,5.4vw,4.6rem);line-height:1.02;letter-spacing:-.025em;opacity:clamp(0,calc((var(--p) - .2)/.15),1);transform:translateY(calc((1 - clamp(0,calc((var(--p) - .2)/.15),1))*30px))}
+.inh{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;gap:clamp(3.2rem,10vh,6.5rem);padding:calc(env(safe-area-inset-top,0px) + 88px) 6vw 4vh;color:var(--b);opacity:clamp(0,calc((1 - var(--p))/.12),1)}.inh>div:first-child{text-align:center;display:flex;flex-direction:column;align-items:center}.inh .eyebrow{justify-content:center}
+.hl{font-family:var(--serif);font-weight:300;font-size:clamp(2.35rem,6.2vw,5.2rem);line-height:1.04;letter-spacing:-.025em;opacity:clamp(0,calc((var(--p) - .46)/.06),1);transform:translateY(calc((1 - clamp(0,calc((var(--p) - .46)/.06),1))*24px))}
 .hl b{font-weight:800}
 .ft4{display:grid;grid-template-columns:1fr 1fr;gap:2rem 1.4rem}
-.it{--r:clamp(0,calc((var(--p) - .3 - var(--i)*.1)/.15),1);opacity:var(--r);transform:translateY(calc((1 - var(--r))*40px));display:grid;gap:.55rem;align-content:start;border-top:1px solid rgba(242,233,216,.3);padding-top:1.1rem}
+.it{--r:clamp(0,calc((var(--p) - .55 - var(--i)*.03)/.08),1);opacity:var(--r);transform:translateY(calc((1 - var(--r))*40px));display:grid;gap:.55rem;align-content:start;border-top:1px solid rgba(242,233,216,.3);padding-top:1.1rem}
 .it b{font-family:var(--serif);font-weight:800;font-size:clamp(2rem,5vw,3.6rem);letter-spacing:-.03em;line-height:1}
 .it span{font-size:.92rem;line-height:1.45;max-width:24ch;opacity:.85}
 .ic{width:44px;height:44px;fill:none;stroke:var(--k);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
 .ic *{stroke-dasharray:160;stroke-dashoffset:calc((1 - var(--r))*160)}
 @media(min-width:800px){.ft4{grid-template-columns:repeat(4,1fr);gap:3rem}}
 .row{border-top:0;position:relative}.row::before{content:"";position:absolute;top:0;left:0;right:0;height:1px;background:rgba(29,59,42,.4);transform:scaleX(0);transform-origin:left;transition:transform 1.4s cubic-bezier(.7,0,.2,1)}.row.in::before{transform:none}
-.hd h2.rv,.big.rv{clip-path:inset(0 0 100% 0);transition:clip-path 1.3s cubic-bezier(.7,0,.2,1),transform 1.3s,opacity .6s}
-.hd h2.in,.big.in{clip-path:inset(-12% 0 -12% 0)}
 
 .lead{position:absolute;left:0;top:50%;width:100%;height:18svh;margin-top:-9svh;z-index:3;fill:none;stroke:var(--k);stroke-width:2.5;stroke-linecap:round;opacity:max(0,calc(1 - var(--p)*14))}
 .lead path{stroke-dasharray:1;stroke-dashoffset:1;animation:ld 1.8s .1s cubic-bezier(.45,.05,.4,1) forwards,ldo .45s 1.85s forwards}
@@ -241,9 +240,10 @@ a{color:inherit;text-decoration:none}
 @keyframes flk{to{fill:var(--k);stroke-width:0}}
 .lead path,.dsv tspan{animation-play-state:paused}
 html.go .lead path,html.go .dsv tspan{animation-play-state:running}
-@media(max-height:700px){#hero .inh{gap:3vh;padding-top:calc(env(safe-area-inset-top,0px) + 64px);padding-bottom:2vh}#hero .hl{font-size:clamp(1.8rem,4.8vw,3.4rem)}#hero .it{gap:.35rem;padding-top:.7rem}#hero .it b{font-size:clamp(1.6rem,4.4vw,3rem)}#hero .ic{width:36px;height:36px}}
-@media(max-width:480px){#hero .ft4{gap:1rem .85rem}#hero .it span{font-size:.82rem}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}#hero{height:100svh}#hero .door.t{transform:translateY(-101%)}#hero .door.b{transform:translateY(101%)}#hero .inh{opacity:1}#hero .hl,#hero .it{opacity:1;transform:none}#hero .it{--r:1}#hero .lead{display:none}#hero .dsv tspan{fill:var(--g);stroke:none;animation:none}#hero .dsv tspan.dot{fill:var(--k)}.nav{opacity:1;animation:none}}
+@media(max-height:700px){#hero .inh{gap:2.6vh;padding-top:calc(env(safe-area-inset-top,0px) + 64px);padding-bottom:2vh}#hero .hl{font-size:clamp(1.8rem,4.8vw,3.4rem)}#hero .it{gap:.35rem;padding-top:.7rem}#hero .it b{font-size:clamp(1.6rem,4.4vw,3rem)}#hero .ic{width:36px;height:36px}#hero .ft4{gap:.9rem 1rem}}
+@media(max-width:700px){#hero{height:240vh}#hero .inh{gap:clamp(2.2rem,6.5vh,3.8rem);padding:calc(env(safe-area-inset-top,0px) + 76px) 6vw calc(3vh + env(safe-area-inset-bottom,0px))}#hero .hl{font-size:clamp(2.2rem,8.8vw,3.1rem)}.cap h3{font-size:clamp(1.7rem,7vw,3.6rem)}#bread{height:380vh}#rev{height:240vh}}
+@media(max-width:480px){#hero .ft4{gap:1rem .85rem}#hero .it span{font-size:.82rem;line-height:1.4}#hero .it b{font-size:clamp(1.6rem,7vw,2.2rem)}#hero .ic{width:34px;height:34px}#hero .inh{gap:2.8vh;padding-left:5vw;padding-right:5vw}#hero .hero-ctas{gap:.6rem;margin-top:1.4rem}#hero .abtn{padding:.85rem 1.15rem;font-size:.74rem;letter-spacing:.1em}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}#hero{height:100svh}#hero .door.t{transform:translateY(-101%)}#hero .door.b{transform:translateY(101%)}#hero .inh{opacity:1}#hero .hl,#hero .it{opacity:1;transform:none}#hero .it{--r:1}#hero .eyebrow,#hero .hero-ctas{opacity:1;transform:none;pointer-events:auto}#hero .lead{display:none}#hero .dsv tspan{fill:var(--g);stroke:none;animation:none}#hero .dsv tspan.dot{fill:var(--k)}.nav{opacity:1;animation:none}}
 .bake-detail{position:absolute;z-index:1;display:block;pointer-events:none;will-change:transform;transform:translate3d(var(--px,0px),var(--py,0px),0) rotate(var(--turn,0deg));transition:transform .38s cubic-bezier(.2,.65,.3,1);color:var(--k)}
 .bake-detail .stem{fill:none;stroke:currentColor;stroke-width:1.35;stroke-linecap:round;stroke-linejoin:round}
 .bake-detail .grain{fill:currentColor}
@@ -276,16 +276,17 @@ html.go .lead path,html.go .dsv tspan{animation-play-state:running}
 .detail-menu{right:4vw;top:17vh;color:var(--g);--turn:15deg}
 .flour-menu{left:5vw;top:25vh;color:var(--k)}
 .hd,#menu .row{position:relative;z-index:2}
-.hd{display:grid;gap:1.5rem;margin-bottom:8vh}
-.hd h2,.big{font-family:var(--serif);font-weight:300;font-size:clamp(2.4rem,7vw,6rem);line-height:.98;letter-spacing:-.03em;color:var(--g)}
+.hd{display:grid;gap:1.5rem;margin-bottom:8vh;justify-items:center;text-align:center}.hd .eyebrow{justify-content:center}
+.hd h2,.big{font-family:var(--serif);font-weight:300;font-size:clamp(2.7rem,7.6vw,6.4rem);line-height:.98;letter-spacing:-.03em;color:var(--g);text-align:center}
 .hd h2 b,.big b{font-weight:800}
 .row{display:grid;grid-template-columns:3rem 1fr;gap:.2rem 1rem;padding:1.6rem 0;border-top:1px solid rgba(29,59,42,.25)}
 .row:last-child{border-bottom:1px solid rgba(29,59,42,.25)}
-.row span{font-size:.72rem;letter-spacing:.2em;color:var(--k);font-weight:500;padding-top:.7rem}
+.row span{font-size:.72rem;letter-spacing:.2em;color:var(--k-ink);font-weight:500;padding-top:.7rem}
 .row h3{font-family:var(--serif);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.4rem);letter-spacing:-.015em;color:var(--g)}
 .row p{grid-column:2;max-width:46ch;line-height:1.55}
-@media(min-width:800px){.hd{grid-template-columns:1fr 1fr;align-items:end}.row{grid-template-columns:4rem 1fr 1fr;align-items:baseline}.row p{grid-column:3}.row span{padding-top:0}}
-.rv{opacity:0;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+@media(min-width:800px){.hd{grid-template-columns:1fr;justify-items:center}.row{grid-template-columns:4rem 1fr 1fr;align-items:baseline}.row p{grid-column:3}.row span{padding-top:0}}
+.rv{opacity:1;transform:translateY(28px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1s cubic-bezier(.2,.7,.2,1)}
+.js-enabled .rv{opacity:0;transform:translateY(28px)}
 .rv.in{opacity:1;transform:none}
 /* reviews */
 #rev{height:360vh;background:var(--b2);color:var(--g)}
@@ -296,11 +297,11 @@ html.go .lead path,html.go .dsv tspan{animation-play-state:running}
 .score{position:absolute;left:5vw;top:calc(env(safe-area-inset-top,0px) + 84px)}
 .score b{font-family:var(--serif);font-size:clamp(3rem,8vw,6rem);font-weight:800;line-height:1;letter-spacing:-.04em}
 .score small{display:block;margin-top:.5rem;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
-.score em{font-style:normal;color:var(--k)}
+.score em{font-style:normal;color:var(--k-ink)}
 .q{position:absolute;left:5vw;right:5vw;top:50%;font-family:var(--serif);font-weight:300;font-style:italic;font-size:clamp(1.9rem,5.6vw,5rem);line-height:1.08;letter-spacing:-.02em;opacity:0}
 .q small{display:block;margin-top:1.4rem;font-family:var(--sans);font-style:normal;font-size:.72rem;letter-spacing:.24em;text-transform:uppercase;font-weight:500}
 /* info */
-#info{position:relative;overflow:hidden;background:var(--g2);color:var(--b);padding:16vh 5vw calc(5vh + env(safe-area-inset-bottom,0px))}
+#info{position:relative;overflow:hidden;background:var(--g2);color:var(--b);padding:16vh 5vw calc(7rem + env(safe-area-inset-bottom,0px))}
 .detail-info{right:4vw;bottom:7vh;color:var(--b);opacity:.16;--turn:12deg}
 .flour-info{left:6vw;top:16vh}
 #info>.big,#info>.cols,#info>.ft{position:relative;z-index:2}
@@ -315,22 +316,58 @@ html.go .lead path,html.go .dsv tspan{animation-play-state:running}
 .ft-links{display:flex;gap:1.2rem}.ft-links a{border-bottom:1px solid var(--k)}.ft-links a:focus-visible{outline:2px solid var(--k);outline-offset:3px}
 @media(max-width:700px){.detail-bread{left:1vw;bottom:15vh}.flour-bread{right:3vw;bottom:16vh}}
 
+.eyebrow{font-size:.72rem;letter-spacing:.28em;text-transform:uppercase;font-weight:500;color:var(--k);display:flex;align-items:center;gap:.8rem}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--k)}
+#hero .eyebrow{margin-bottom:1.2rem;opacity:clamp(0,calc((var(--p) - .46)/.05),1)}
+.hero-ctas{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.8rem;opacity:clamp(0,calc((var(--p) - .5)/.06),1);transform:translateY(calc((1 - clamp(0,calc((var(--p) - .5)/.06),1))*16px));pointer-events:none}
+#hero.hero-open .hero-ctas{pointer-events:auto}
+.abtn{display:inline-flex;align-items:center;gap:.55rem;font:500 .82rem var(--sans);letter-spacing:.12em;text-transform:uppercase;padding:.95rem 1.5rem;border-radius:99px;background:var(--k);color:var(--g2);transition:transform .3s,background .3s}
+.abtn:hover{transform:translateY(-2px);background:#e09aa6}
+.abtn.ghost{background:transparent;color:var(--b);border:1px solid rgba(242,233,216,.55)}
+.abtn svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.score .stars{display:inline-flex;gap:2px;color:var(--k-ink);vertical-align:-2px;margin-right:.4rem}
+.score .stars svg{width:15px;height:15px;fill:currentColor}
+.rev-head{position:absolute;right:5vw;top:calc(env(safe-area-inset-top,0px) + 84px);text-align:right;z-index:2;max-width:30ch}
+.rev-head .eb{color:var(--k-ink)}
+.rev-head p{margin-top:.6rem;font-size:.95rem;line-height:1.55;color:var(--g)}
+@media(max-width:700px){.rev-head{display:none}}
+.cols h3 svg{width:17px;height:17px;fill:none;stroke:var(--k);stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;vertical-align:-3px;margin-right:.45rem}
+#info .eyebrow{margin-bottom:1.4rem;justify-content:center}
 .file-open-notice{display:none}
 .file-open .file-open-notice{display:block;position:fixed;left:5vw;right:5vw;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:100;padding:1rem 1.2rem;border:1px solid rgba(242,233,216,.45);background:var(--g2);color:var(--b);font-size:.88rem;line-height:1.5;box-shadow:0 12px 36px rgba(0,0,0,.22)}</style>
+<link rel="stylesheet" href="/assets/order.css">
 <script>if(location.protocol==="file:")document.documentElement.classList.add("file-open");</script>
 <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.128.0/build/three.module.js"}}
 </script></head>
 <body>
 <div class="bar" id="bar"></div>
-<nav class="nav" id="nav"><b>Puro Pão</b><a class="c" href="https://wa.me/5584986224535" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">WhatsApp</a></nav>
+<nav class="nav" id="nav" aria-label="Navegação principal">
+  <a class="brand" href="#hero">Puro Pão<span class="brand-dot">.</span><span class="brand-sub">Padaria &amp; Confeitaria</span></a>
+  <div class="nav-right">
+    <div class="nl" id="navLinks">
+      <a class="c" href="#menu">Cardápio</a>
+      <a class="c" href="#pedido">Fazer pedido</a>
+      <a class="c" href="#info">Visite-nos</a>
+      <a class="c" href="https://wa.me/5584986224535" target="_blank" rel="noopener noreferrer" aria-label="Conversar pelo WhatsApp">WhatsApp</a>
+    </div>
+    <button type="button" class="nav-cart" id="navCart" aria-label="Abrir cesto (0 itens)">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8L5 8z"/><path d="M8.5 8a3.5 3.5 0 017 0"/></svg>
+      <span>Cesto</span>
+      <span class="nav-cart-n is-zero" id="navCartN">0</span>
+    </button>
+    <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Abrir menu de navegação">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</nav>
 <div class="file-open-notice" role="alert">Para carregar os modelos 3D, feche esta aba e abra <strong>Abrir Puro Pão.bat</strong> nesta pasta.</div>
 
-
+<main id="conteudo">
 <section class="scene" id="hero"><div class="pin">
 <svg class="bake-detail wheat-detail detail-hero" data-parallax data-depth=".45" viewBox="0 0 88 140" aria-hidden="true"><path class="stem" d="M19 132C35 108 55 70 46 11M27 116Q15 104 7 92M34 101Q54 92 66 78M40 83Q22 72 16 61M45 65Q63 55 70 42M47 46Q33 37 31 25"/><g class="grain"><ellipse cx="41" cy="18" rx="4" ry="9" transform="rotate(-25 41 18)"/><ellipse cx="34" cy="31" rx="4" ry="9" transform="rotate(-48 34 31)"/><ellipse cx="51" cy="40" rx="4" ry="9" transform="rotate(40 51 40)"/><ellipse cx="19" cy="62" rx="4" ry="9" transform="rotate(-42 19 62)"/><ellipse cx="65" cy="45" rx="4" ry="9" transform="rotate(38 65 45)"/><ellipse cx="28" cy="76" rx="4" ry="9" transform="rotate(-45 28 76)"/><ellipse cx="59" cy="81" rx="4" ry="9" transform="rotate(40 59 81)"/><ellipse cx="17" cy="96" rx="4" ry="9" transform="rotate(-48 17 96)"/><ellipse cx="52" cy="97" rx="4" ry="9" transform="rotate(38 52 97)"/></g></svg>
 <svg class="bake-detail flour-detail flour-hero" data-parallax data-depth=".8" viewBox="0 0 60 60" aria-hidden="true"><circle cx="12" cy="18" r="2.2"/><circle cx="29" cy="10" r="1.5"/><circle cx="43" cy="21" r="2.8"/><circle cx="20" cy="35" r="1.7"/><circle cx="47" cy="43" r="1.4"/><circle cx="34" cy="51" r="2"/></svg>
-  <div class="inh"><p class="hl">Uma padaria de bairro,<br><b>feita desde cedo.</b></p><div class="ft4">
+  <div class="inh"><div><p class="eyebrow">Padaria &amp; Confeitaria · Passa e Fica (RN)</p><p class="hl">Pão quentinho,<br><b>para começar bem o seu dia.</b></p></div><div class="ft4">
 <div class="it" style="--i:0"><svg class="ic" viewBox="0 0 48 48"><circle cx="24" cy="24" r="8"/><path d="M24 6v6M24 36v6M6 24h6M36 24h6M11 11l4 4M33 33l4 4M37 11l-4 4M15 33l-4 4"/></svg><b>05:30</b><span>Primeira fornada, de segunda a sábado</span></div>
 <div class="it" style="--i:1"><svg class="ic" viewBox="0 0 48 48"><path d="M24 6l5.5 11.5 12.5 1.7-9.1 8.8 2.3 12.5L24 34.6 12.8 40.5l2.3-12.5L6 19.2l12.5-1.7z"/></svg><b>4,7</b><span>Nota no Google, em 40 avaliações</span></div>
 <div class="it" style="--i:2"><svg class="ic" viewBox="0 0 48 48"><circle cx="24" cy="24" r="16"/><path d="M24 14v20M29 18h-7a3.5 3.5 0 000 7h4a3.5 3.5 0 010 7h-7"/></svg><b>R$ 1–20</b><span>Por pessoa, com preço justo</span></div>
@@ -350,27 +387,109 @@ html.go .lead path,html.go .dsv tspan{animation-play-state:running}
   <svg class="bake-detail flour-detail flour-bread" data-parallax data-depth=".85" viewBox="0 0 60 60" aria-hidden="true"><circle cx="12" cy="18" r="2.2"/><circle cx="29" cy="10" r="1.5"/><circle cx="43" cy="21" r="2.8"/><circle cx="20" cy="35" r="1.7"/><circle cx="47" cy="43" r="1.4"/><circle cx="34" cy="51" r="2"/></svg>
   <div class="tag"><div class="eb">Fornada do dia</div><div class="product-name" id="productName">Pão artesanal</div></div>
   <div class="cnt" id="cnt">01 / 04</div>
-<div class="cap"><i></i><div class="n">01</div><h3>Casca dourada</h3><p>Crocante por fora, assada de manhã cedo para chegar quente à mesa.</p></div>
-  <div class="cap"><i></i><div class="n">02</div><h3>Forno aceso às 5h30</h3><p>De segunda a sábado, a primeira fornada sai antes do café da manhã.</p></div>
-  <div class="cap"><i></i><div class="n">03</div><h3>Café da manhã</h3><p>Pão fresco, café e preços justos: a maioria das pessoas gasta entre R$ 1 e R$ 20.</p></div>
-  <div class="cap"><i></i><div class="n">04</div><h3>Faça sua encomenda</h3><p>Pães, bolos e salgados sob encomenda pelo (84) 98622-4535.</p></div>
+<div class="cap"><i></i><div class="n">01 · Casca e miolo</div><h3>Dourado por fora, macio por dentro</h3><p>Nossos pães saem do forno ao longo do dia, com casca crocante e miolo fofo — prontos para o café ou para levar para casa.</p></div>
+  <div class="cap"><i></i><div class="n">02 · Primeira fornada</div><h3>Forno aceso às 05:30</h3><p>De segunda a sábado, a primeira fornada fica pronta bem cedinho; aos domingos, servimos o café da manhã até as 10:00.</p></div>
+  <div class="cap"><i></i><div class="n">03 · Café da manhã</div><h3>Café passado na hora</h3><p>Pão quente, café coado e preço justo: a maioria dos clientes gasta entre R$ 1 e R$ 20 por pessoa.</p></div>
+  <div class="cap"><i></i><div class="n">04 · Faça seu pedido</div><h3>Peça pelo site, retire na padaria</h3><p>Monte o pedido aqui mesmo, sem cadastro, e envie pelo WhatsApp (84) 98622-4535. É rápido e sem pagar no site.</p></div>
 </div></section>
 
 <section id="menu">
   <svg class="bake-detail wheat-detail detail-menu" data-parallax data-depth=".5" viewBox="0 0 88 140" aria-hidden="true"><path class="stem" d="M19 132C35 108 55 70 46 11M27 116Q15 104 7 92M34 101Q54 92 66 78M40 83Q22 72 16 61M45 65Q63 55 70 42M47 46Q33 37 31 25"/><g class="grain"><ellipse cx="41" cy="18" rx="4" ry="9" transform="rotate(-25 41 18)"/><ellipse cx="34" cy="31" rx="4" ry="9" transform="rotate(-48 34 31)"/><ellipse cx="51" cy="40" rx="4" ry="9" transform="rotate(40 51 40)"/><ellipse cx="19" cy="62" rx="4" ry="9" transform="rotate(-42 19 62)"/><ellipse cx="65" cy="45" rx="4" ry="9" transform="rotate(38 65 45)"/><ellipse cx="28" cy="76" rx="4" ry="9" transform="rotate(-45 28 76)"/><ellipse cx="59" cy="81" rx="4" ry="9" transform="rotate(40 59 81)"/><ellipse cx="17" cy="96" rx="4" ry="9" transform="rotate(-48 17 96)"/><ellipse cx="52" cy="97" rx="4" ry="9" transform="rotate(38 52 97)"/></g></svg>
   <svg class="bake-detail flour-detail flour-menu" data-parallax data-depth=".75" viewBox="0 0 60 60" aria-hidden="true"><circle cx="12" cy="18" r="2.2"/><circle cx="29" cy="10" r="1.5"/><circle cx="43" cy="21" r="2.8"/><circle cx="20" cy="35" r="1.7"/><circle cx="47" cy="43" r="1.4"/><circle cx="34" cy="51" r="2"/></svg>
-  <div class="hd"><h2 class="rv">Do forno<br>à <b>confeitaria</b></h2><p class="rv" style="max-width:36ch;line-height:1.6">Uma mesa simples e farta, no ritmo de uma padaria de bairro. Veja o que você encontra por aqui.</p></div>
-  <div class="row rv"><span>01</span><h3>Pães</h3><p>Fornadas frescas ao longo do dia, para o café ou para levar para casa.</p></div>
-  <div class="row rv"><span>02</span><h3>Café da manhã</h3><p>Servido logo cedo, com pão quente e café. Muito elogiado pelos clientes.</p></div>
-  <div class="row rv"><span>03</span><h3>Bolos e doces</h3><p>Confeitaria para o lanche da tarde e para as datas especiais.</p></div>
-  <div class="row rv"><span>04</span><h3>Salgados</h3><p>Para o lanche rápido, a qualquer hora em que a padaria estiver aberta.</p></div>
-  <div class="row rv"><span>05</span><h3>Encomendas</h3><p>Fale pelo telefone ou WhatsApp e combine o seu pedido.</p></div>
+  <div class="hd"><div><p class="eyebrow rv">Cardápio da casa</p><h2 class="rv">Do forno<br>à <b>confeitaria</b></h2></div></div>
+  <div class="row rv"><img class="row-img" src="/assets/img/pao-frances.jpg" alt="" loading="lazy" width="144" height="144"><span>01</span><h3>Pães</h3><p>Fornadas frescas ao longo do dia — francês, doce e integral — para o café da manhã ou para levar para casa.</p></div>
+  <div class="row rv"><img class="row-img" src="/assets/img/cafe-coado.jpg" alt="" loading="lazy" width="144" height="144"><span>02</span><h3>Café da manhã</h3><p>Servido logo cedo, com pão quente e café passado na hora. É o momento mais elogiado pelos nossos clientes.</p></div>
+  <div class="row rv"><img class="row-img" src="/assets/img/bolo-inteiro.jpg" alt="" loading="lazy" width="144" height="144"><span>03</span><h3>Bolos e doces</h3><p>Bolos inteiros, fatias e docinhos para o lanche da tarde e para celebrar as datas especiais.</p></div>
+  <div class="row rv"><img class="row-img" src="/assets/img/coxinha.jpg" alt="" loading="lazy" width="144" height="144"><span>04</span><h3>Salgados</h3><p>Coxinhas e salgados assados para o lanche rápido, a qualquer hora em que a padaria estiver aberta.</p></div>
+  <div class="row rv"><img class="row-img" src="/assets/img/pao-doce.jpg" alt="" loading="lazy" width="144" height="144"><span>05</span><h3>Encomendas</h3><p>Precisa de uma quantidade maior? Monte o pedido no site e envie pelo WhatsApp, ou combine pelo telefone (84) 98622-4535.</p></div>
+  <div class="mq" aria-hidden="true"><div><span>Pão quente<b></b>Café coado<b></b>Bolo caseiro<b></b>Salgado na hora<b></b></span><span>Pão quente<b></b>Café coado<b></b>Bolo caseiro<b></b>Salgado na hora<b></b></span></div></div>
 </section>
+
+<section id="pedido">
+  <div class="order-hero">
+    <div class="order-hero-title-wrap">
+      <p class="eyebrow hero-seq" data-seq="1">Peça online · Retire ou receba</p>
+      <h2 class="order-title hero-seq" data-seq="1">Monte seu<br><b>pedido</b></h2>
+    </div>
+    
+  </div>
+  <div class="order-toolbar">
+    <div class="order-tools">
+      <div class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8"/></svg>
+        <input id="busca" type="search" placeholder="Buscar pães, bolos, salgados..." aria-label="Buscar no cardápio">
+        <button type="button" class="search-clear" id="clearBusca" aria-label="Limpar busca" hidden>×</button>
+      </div>
+      <p class="grid-count" id="gridCount" aria-live="polite"></p>
+    </div>
+    <div class="chips" id="chips" role="group" aria-label="Filtrar itens por categoria"></div>
+  </div>
+  <div class="grid" id="grid"><noscript><p>Ative o JavaScript para montar o pedido, ou chame a padaria no <a href="https://wa.me/5584986224535">WhatsApp</a>.</p></noscript></div>
+</section>
+<button class="fab" id="fab" type="button"><svg class="fab-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8L5 8z"/><path d="M8.5 8a3.5 3.5 0 017 0"/></svg><b id="fabN">0</b><span id="fabT">Ver cesto</span></button>
+<p class="sr" id="orderStatus" role="status" aria-live="polite"></p>
+<div class="ov" id="ov" aria-hidden="true"></div>
+<aside class="dr" id="dr" role="dialog" aria-modal="true" aria-labelledby="drT" aria-hidden="true" inert>
+  <header>
+    <div>
+      <h2 id="drT">Seu cesto</h2>
+      <p class="dr-sub">Revise os itens e informe seus dados</p>
+    </div>
+    <button type="button" id="x" aria-label="Fechar pedido"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+  </header>
+  <div class="dv">
+    <div class="e0" id="e0">
+      <svg class="e0-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1.2 11a2 2 0 01-2 1.8H8.2a2 2 0 01-2-1.8L5 8z"/><path d="M8.5 8a3.5 3.5 0 017 0M9.5 12.5v4M14.5 12.5v4"/></svg>
+      <p><b>Seu cesto ainda está vazio.</b><span>Adicione pães, bolos ou salgados do cardápio para começar.</span></p>
+      <button type="button" class="e0-btn" id="e0go">Explorar o cardápio</button>
+    </div>
+    <h3 class="ls-t" id="lsT" hidden>Itens escolhidos</h3>
+    <ul class="ls" id="ls" aria-label="Itens do pedido"></ul>
+    <button type="button" class="clear" id="clear" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M9 7V5a1 1 0 011-1h4a1 1 0 011 1v2m-9 0l1 13h10l1-13"/></svg>Esvaziar o cesto</button>
+    <div class="fm" id="fmBox">
+      <h3 class="fm-t">Seus dados</h3>
+      <label>Seu nome<input id="nome" autocomplete="given-name" placeholder="Como podemos te chamar?" aria-describedby="nomeErr"></label>
+      <p class="err" id="nomeErr" role="alert" hidden>Informe seu nome para identificarmos o pedido.</p>
+      <div class="seg" id="seg" role="group" aria-label="Como quer receber o pedido"><button type="button" data-m="retirada" aria-pressed="true">Retirar na padaria</button></div>
+      <p class="hint" id="modeHint">Retirada: R. Genival Barbosa de Souza, 207 — Centro.</p>
+      <label id="addrL" hidden>Endereço de entrega<input id="addr" autocomplete="street-address" placeholder="Rua, número, bairro e referência" aria-describedby="addrErr"></label>
+      <p class="err" id="addrErr" role="alert" hidden>Informe o endereço completo para a entrega.</p>
+      <div class="r2"><label>Dia<select id="dia"><option>Hoje</option><option>Amanhã</option></select></label><label>Horário<input id="hora" type="time" aria-label="Horário desejado"></label></div>
+      <p class="hint">Se não informar o horário, combinamos na conversa.</p>
+      <label>Observações<textarea id="obs" rows="2" placeholder="Ex.: bem assadinho, sem açúcar, bolo com menos doce…"></textarea></label>
+    </div>
+  </div>
+  <footer>
+    <div class="tt" id="tt" aria-live="polite"></div>
+    <button type="button" class="ok" id="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 01-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1121 11.5z"/></svg><span>Revisar Mensagem</span></button>
+    <small>Você confere a mensagem antes de abrir o WhatsApp. Nada é cobrado no site.</small>
+  </footer>
+  <div class="done" id="done" role="status">
+    <div class="done-head">
+      <div>
+        <p class="done-eyebrow">Revisão do pedido · <span id="dn"></span></p>
+        <h2>Tudo pronto para enviar</h2>
+      </div>
+      <button type="button" class="done-back" id="doneBack">Editar</button>
+    </div>
+    <pre class="done-preview" id="donePreview"></pre>
+    <div class="done-actions">
+      <a class="done-wa" id="go" href="#" target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp</a>
+      <div class="done-sec-row">
+        <button type="button" class="done-sec" id="copyMsg">Copiar mensagem</button>
+        <button type="button" class="done-sec" id="again">Novo pedido</button>
+      </div>
+    </div>
+  </div>
+</aside>
+
 
 <section class="scene" id="rev"><div class="pin">
   <svg class="bake-detail wheat-detail detail-rev" data-parallax data-depth=".48" viewBox="0 0 88 140" aria-hidden="true"><path class="stem" d="M19 132C35 108 55 70 46 11M27 116Q15 104 7 92M34 101Q54 92 66 78M40 83Q22 72 16 61M45 65Q63 55 70 42M47 46Q33 37 31 25"/><g class="grain"><ellipse cx="41" cy="18" rx="4" ry="9" transform="rotate(-25 41 18)"/><ellipse cx="34" cy="31" rx="4" ry="9" transform="rotate(-48 34 31)"/><ellipse cx="51" cy="40" rx="4" ry="9" transform="rotate(40 51 40)"/><ellipse cx="19" cy="62" rx="4" ry="9" transform="rotate(-42 19 62)"/><ellipse cx="65" cy="45" rx="4" ry="9" transform="rotate(38 65 45)"/><ellipse cx="28" cy="76" rx="4" ry="9" transform="rotate(-45 28 76)"/><ellipse cx="59" cy="81" rx="4" ry="9" transform="rotate(40 59 81)"/><ellipse cx="17" cy="96" rx="4" ry="9" transform="rotate(-48 17 96)"/><ellipse cx="52" cy="97" rx="4" ry="9" transform="rotate(38 52 97)"/></g></svg>
   <svg class="bake-detail flour-detail flour-rev" data-parallax data-depth=".8" viewBox="0 0 60 60" aria-hidden="true"><circle cx="12" cy="18" r="2.2"/><circle cx="29" cy="10" r="1.5"/><circle cx="43" cy="21" r="2.8"/><circle cx="20" cy="35" r="1.7"/><circle cx="47" cy="43" r="1.4"/><circle cx="34" cy="51" r="2"/></svg>
-  <div class="score"><b>4,7</b><small><em>★★★★★</em> &nbsp;40 avaliações no Google</small></div>
+  <h2 class="sr">Avaliações dos clientes</h2>
+  
+  <div class="score"><b>4,7</b><small><span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.8-5.3 4.8 1.5 7-6.2-3.6L5.8 21.2l1.5-7L2 9.4l7.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.8-5.3 4.8 1.5 7-6.2-3.6L5.8 21.2l1.5-7L2 9.4l7.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.8-5.3 4.8 1.5 7-6.2-3.6L5.8 21.2l1.5-7L2 9.4l7.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.8-5.3 4.8 1.5 7-6.2-3.6L5.8 21.2l1.5-7L2 9.4l7.1-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.8-5.3 4.8 1.5 7-6.2-3.6L5.8 21.2l1.5-7L2 9.4l7.1-.8z"/></svg></span>40 avaliações no Google</small></div>
   <div class="q">“Bons preços e boa comida.”<small>Cliente · Google</small></div>
   <div class="q">“O preço muito justo e o ambiente, apesar de pequeno, é bem agradável.”<small>Cliente · Google</small></div>
   <div class="q">“Café da manhã excelente!”<small>Cliente · Google</small></div>
@@ -379,19 +498,23 @@ html.go .lead path,html.go .dsv tspan{animation-play-state:running}
 <section id="info">
   <svg class="bake-detail wheat-detail detail-info" data-parallax data-depth=".42" viewBox="0 0 88 140" aria-hidden="true"><path class="stem" d="M19 132C35 108 55 70 46 11M27 116Q15 104 7 92M34 101Q54 92 66 78M40 83Q22 72 16 61M45 65Q63 55 70 42M47 46Q33 37 31 25"/><g class="grain"><ellipse cx="41" cy="18" rx="4" ry="9" transform="rotate(-25 41 18)"/><ellipse cx="34" cy="31" rx="4" ry="9" transform="rotate(-48 34 31)"/><ellipse cx="51" cy="40" rx="4" ry="9" transform="rotate(40 51 40)"/><ellipse cx="19" cy="62" rx="4" ry="9" transform="rotate(-42 19 62)"/><ellipse cx="65" cy="45" rx="4" ry="9" transform="rotate(38 65 45)"/><ellipse cx="28" cy="76" rx="4" ry="9" transform="rotate(-45 28 76)"/><ellipse cx="59" cy="81" rx="4" ry="9" transform="rotate(40 59 81)"/><ellipse cx="17" cy="96" rx="4" ry="9" transform="rotate(-48 17 96)"/><ellipse cx="52" cy="97" rx="4" ry="9" transform="rotate(38 52 97)"/></g></svg>
   <svg class="bake-detail flour-detail flour-info" data-parallax data-depth=".75" viewBox="0 0 60 60" aria-hidden="true"><circle cx="12" cy="18" r="2.2"/><circle cx="29" cy="10" r="1.5"/><circle cx="43" cy="21" r="2.8"/><circle cx="20" cy="35" r="1.7"/><circle cx="47" cy="43" r="1.4"/><circle cx="34" cy="51" r="2"/></svg>
+  <p class="eyebrow rv">Visite-nos</p>
   <h2 class="big rv">Passe por aqui,<br><b>a mesa está posta.</b></h2>
   <div class="cols">
-    <div class="rv"><h3>Horários</h3><p><span id="status" style="color:var(--k)"></span><br>Segunda a sábado<br>05:30–10:00 · 14:00–19:00<br>Domingo<br>05:30–10:00</p></div>
-    <div class="rv"><h3>Endereço</h3><p>R. Genival Barbosa de Souza, 207<br>Centro, Passa e Fica · RN<br>CEP 59218-000<br><a href="https://www.google.com/maps/search/?api=1&query=Puro+P%C3%A3o+Padaria+Passa+e+Fica+RN" target="_blank" rel="noopener">Como chegar</a></p></div>
-    <div class="rv"><h3>Contato</h3><p><a href="tel:+5584986224535">(84) 98622-4535</a><br>Encomendas por telefone<br><a href="https://instagram.com/padariapuropao" target="_blank" rel="noopener">@padariapuropao</a> · 3,3 mil seguidores</p></div>
+    <div class="rv"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></svg>Horários</h3><p><span id="status" style="color:var(--k)"></span><br>Segunda a sábado<br>05:30–10:00 · 14:00–19:00<br>Domingo<br>05:30–10:00</p></div>
+    <div class="rv"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.5-7-11a7 7 0 0114 0c0 5.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>Endereço</h3><p>R. Genival Barbosa de Souza, 207<br>Centro, Passa e Fica · RN<br>CEP 59218-000<br><a href="https://www.google.com/maps/search/?api=1&query=Puro+P%C3%A3o+Padaria+Passa+e+Fica+RN" target="_blank" rel="noopener noreferrer">Como chegar</a></p></div>
+    <div class="rv"><h3><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></svg>Contato</h3><p><a href="tel:+5584986224535">(84) 98622-4535</a><br>Encomendas por telefone ou WhatsApp<br><a href="https://instagram.com/padariapuropao" target="_blank" rel="noopener noreferrer">@padariapuropao</a> · 3,3 mil seguidores</p></div>
   </div>
-  <div class="ft"><span>Puro Pão Padaria &amp; Confeitaria</span><nav class="ft-links" aria-label="Sobre o site"><a href="/about">Sobre</a><a href="/contact">Contato</a><a href="/privacy">Privacidade</a></nav><span>Passa e Fica · Rio Grande do Norte</span></div>
+  <div class="ft"><span>Puro Pão Padaria &amp; Confeitaria</span><nav class="ft-links" aria-label="Sobre o site"><a href="/about">Sobre</a><a href="/contact">Contato</a><a href="/privacy">Privacidade</a></nav><span>Fotos ilustrativas: Unsplash e Wikimedia Commons · Passa e Fica (RN)</span></div>
 </section>
+</main>
 
+<script src="/assets/order.js" defer></script>
 <script type="module">
 import * as THREE from "three";
 import { GLTFLoader } from "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/jsm/loaders/GLTFLoader.js";
-const startIntro=()=>document.documentElement.classList.add('go');
+import { RoomEnvironment } from "https://cdn.jsdelivr.net/npm/three@0.128.0/examples/jsm/environments/RoomEnvironment.js";
+const startIntro=()=>{document.documentElement.classList.add('go');document.documentElement.classList.add('js-enabled');};
 const fontsReady=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
 Promise.race([fontsReady,new Promise(r=>setTimeout(r,1000))]).then(startIntro,startIntro);
 const $=s=>document.querySelector(s),cl=(v,a=0,b=1)=>Math.min(b,Math.max(a,v)),ss=(a,b,v)=>{v=cl((v-a)/(b-a));return v*v*(3-2*v)};
@@ -401,23 +524,27 @@ const cur=R.find(r=>m>=r[0]&&m<r[1]);let s;
 if(cur)s='Aberto · fecha às '+f(cur[1]);else{const nx=R.find(r=>m<r[0]);s=nx?'Fechado · abre às '+f(nx[0]):'Fechado · abre amanhã às 05:30'}
 $('#status').textContent=s}catch(e){$('#status').textContent='Abre às 05:30'}})();
 const cv=$('#cv'),R=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
-R.setPixelRatio(Math.min(devicePixelRatio,2));R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=1.1;
+R.setPixelRatio(Math.min(devicePixelRatio,innerWidth<700?1.6:2));R.outputEncoding=THREE.sRGBEncoding;R.toneMapping=THREE.ACESFilmicToneMapping;R.toneMappingExposure=.92;
 const S=new THREE.Scene(),C=new THREE.PerspectiveCamera(32,1,.1,50);C.position.set(0,1.5,6.4);C.lookAt(0,-.05,0);
-S.add(new THREE.HemisphereLight(0xffe6c4,0x14261b,.85));
-const L1=new THREE.DirectionalLight(0xfff0d6,2.1);L1.position.set(3,5,3);S.add(L1);
-const L2=new THREE.DirectionalLight(0xffb98a,1.8);L2.position.set(-4,2,-3);S.add(L2);
+S.add(new THREE.HemisphereLight(0xffdfae,0x14261b,.5));
+const L1=new THREE.DirectionalLight(0xffe3b8,1.35);L1.position.set(3,5,3);S.add(L1);
+const L2=new THREE.DirectionalLight(0xff9e5e,1.15);L2.position.set(-4,2,-3);S.add(L2);
+try{S.environment=new THREE.PMREMGenerator(R).fromScene(new RoomEnvironment(),.04).texture}catch(e){}
+const oven=new THREE.PointLight(0xff8a3d,1.55,9);oven.position.set(-1.6,.9,2.2);S.add(oven);
 const bread=new THREE.Group();
+const stc=document.createElement('canvas');stc.width=stc.height=64;const sx=stc.getContext('2d'),sg=sx.createRadialGradient(32,32,2,32,32,32);sg.addColorStop(0,'rgba(255,246,224,.9)');sg.addColorStop(1,'rgba(255,246,224,0)');sx.fillStyle=sg;sx.fillRect(0,0,64,64);
+const steamTex=new THREE.CanvasTexture(stc),steam=[];for(let i=0;i<14;i++){const sp=new THREE.Sprite(new THREE.SpriteMaterial({map:steamTex,transparent:true,opacity:0,depthWrite:false}));sp.userData={x:(Math.random()-.5)*1.3,z:(Math.random()-.5)*.6,o:i/14};steam.push(sp)}
 const sc=document.createElement('canvas');sc.width=sc.height=256;const x2=sc.getContext('2d'),gd=x2.createRadialGradient(128,128,10,128,128,128);
 gd.addColorStop(0,'rgba(0,0,0,.65)');gd.addColorStop(1,'rgba(0,0,0,0)');x2.fillStyle=gd;x2.fillRect(0,0,256,256);
 const sh=new THREE.Mesh(new THREE.CircleGeometry(2.7,48),new THREE.MeshBasicMaterial({map:new THREE.CanvasTexture(sc),transparent:true,depthWrite:false}));
  sh.rotation.x=-Math.PI/2;sh.position.y=-.06;
-const grp=new THREE.Group(),tilt=new THREE.Group();tilt.add(bread);grp.add(tilt,sh);S.add(grp);
+const grp=new THREE.Group(),tilt=new THREE.Group();tilt.add(bread);grp.add(tilt,sh,...steam);S.add(grp);
 const clock=new THREE.Clock();
 const dp=[];for(let i=0;i<120;i++){const a=Math.random()*6.28,r=1.6+Math.random()*2.2;dp.push(Math.cos(a)*r,(Math.random()-.4)*2.2,Math.sin(a)*r*.6)}
 const dg=new THREE.BufferGeometry();dg.setAttribute('position',new THREE.Float32BufferAttribute(dp,3));
 const dust=new THREE.Points(dg,new THREE.PointsMaterial({color:0xfff6e0,size:.028,transparent:true,opacity:.52,depthWrite:false}));grp.add(dust);
 let W,H;function size(){const p=$('#bread .pin');W=p.clientWidth;H=p.clientHeight;R.setSize(W,H,false);C.aspect=W/H;C.updateProjectionMatrix()}
-const scenes=[...document.querySelectorAll('.scene')],caps=[...document.querySelectorAll('.cap')],qs=[...document.querySelectorAll('.q')],nav=$('#nav');
+const scenes=[...document.querySelectorAll('.scene')],caps=[...document.querySelectorAll('.cap')],qs=[...document.querySelectorAll('.q')],nav=$('#nav'),heroEl=$('#hero');
 const prefersReducedMotion=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const pointer={x:0,y:0,tx:0,ty:0},details=[...document.querySelectorAll('[data-parallax]')];
 const modelStatus=$('#modelStatus'),modelLoader=new GLTFLoader();
@@ -425,8 +552,22 @@ let wheatMixer=null,modelsLoading=false,modelsLoaded=false;
 // Os .glb ficam em assets/models/ ou ao lado do index.html; tenta as duas pastas.
 const modelDirs=['assets/models/',''];
 const loadModelFile=async file=>{let lastError;for(const dir of modelDirs){try{return await modelLoader.loadAsync(dir+file)}catch(error){lastError=error}}throw lastError};
-const loadAndPlace=async(file,maxSize,x,z)=>{
+const warmModel=(model,tint,envIntensity)=>{
+ model.traverse(obj=>{
+  if(!obj.isMesh)return;
+  const mats=Array.isArray(obj.material)?obj.material:[obj.material];
+  mats.forEach(mat=>{
+   if(!mat||!mat.isMeshStandardMaterial)return;
+   mat.envMapIntensity=envIntensity;
+   if(mat.color){const c=mat.color;mat.color=new THREE.Color(c.r*tint[0],c.g*tint[1],c.b*tint[2]);}
+   mat.roughness=mat.roughness==null?.85:Math.min(1,mat.roughness+.12);
+   mat.metalness=0;mat.needsUpdate=true;
+  });
+ });
+};
+const loadAndPlace=async(file,maxSize,x,z,tint,envIntensity)=>{
  const gltf=await loadModelFile(file),model=gltf.scene;
+ if(tint)warmModel(model,tint,envIntensity==null?.35:envIntensity);
  model.updateMatrixWorld(true);
  const bounds=new THREE.Box3().setFromObject(model),size=bounds.getSize(new THREE.Vector3()),center=bounds.getCenter(new THREE.Vector3());
  const largest=Math.max(size.x,size.y,size.z)||1,scale=maxSize/largest;
@@ -436,7 +577,7 @@ const loadAndPlace=async(file,maxSize,x,z)=>{
 const loadModels=async()=>{
  if(modelsLoading||modelsLoaded)return;modelsLoading=true;
  const narrow=innerWidth<700;
- const results=await Promise.allSettled([loadAndPlace('bread.glb',2.05,0,.05),loadAndPlace('rmit_wheat_spin.glb',narrow?1.25:1.4,narrow?-.86:-1.18,narrow?-.35:-.55),loadAndPlace('flour_aridll.glb',narrow?.52:.64,narrow?.78:.9,narrow?.5:-.25)]);
+ const results=await Promise.allSettled([loadAndPlace('bread.glb',2.05,0,.05,[1.06,.8,.55],.32),loadAndPlace('rmit_wheat_spin.glb',narrow?1.25:1.4,narrow?-.86:-1.18,narrow?-.35:-.55,[1.05,.82,.52],.28),loadAndPlace('flour_aridll.glb',narrow?.52:.64,narrow?.78:.9,narrow?.5:-.25,[1,.9,.75],.3)]);
  const [loaf,wheat,flour]=results;
  if(loaf.status==='rejected')console.warn('Não foi possível carregar o modelo do pão.',loaf.reason);
  if(wheat.status==='rejected')console.warn('Não foi possível carregar o modelo do trigo.',wheat.reason);
@@ -446,7 +587,7 @@ const loadModels=async()=>{
  if(loaf.status==='fulfilled')modelStatus.hidden=true;else if(modelsLoaded)modelStatus.textContent='O pão principal não pôde ser carregado.';else modelStatus.textContent='A fornada não pôde ser carregada.';
  modelsLoading=false;
 };
-const modelObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)){loadModels();modelObserver.disconnect()}},{rootMargin:'260px 0px'}):null;
+const modelObserver='IntersectionObserver' in window?new IntersectionObserver(entries=>{if(entries.some(entry=>entry.isIntersecting)){loadModels();modelObserver.disconnect()}},{rootMargin:'700px 0px'}):null;
 if(modelObserver)modelObserver.observe($('#bread'));else loadModels();
 if(!prefersReducedMotion&&matchMedia('(hover:hover)').matches){
  addEventListener('pointermove',event=>{
@@ -463,10 +604,14 @@ function frame(){
  sy+=(scrollY-sy)*.1;if(Math.abs(scrollY-sy)<.1)sy=scrollY;
  pointer.x+=(pointer.tx-pointer.x)*.08;pointer.y+=(pointer.ty-pointer.y)*.08;
  const P={};scenes.forEach((s,i)=>{const span=hs[i]-vh,p=span>1?cl((sy-tops[i])/span):0;s.style.setProperty('--p',p.toFixed(4));P[s.id]=p});
+ heroEl.classList.toggle('hero-open',P.hero>.5);
  const bp=P.bread,inB=sy+vh>tops[1]&&sy<tops[1]+hs[1];
  if(inB){
-  const a=prefersReducedMotion?1:ss(0,.07,bp)*(1-ss(.95,1,bp)),asp=W/Math.max(H,1),base=W<700?Math.min(.72,Math.max(.62,asp*1.4)):Math.min(1.15,Math.max(.48,asp*1.18));
+  const a=prefersReducedMotion?1:1-ss(.95,1,bp),asp=W/Math.max(H,1),base=W<700?Math.min(.72,Math.max(.62,asp*1.4)):Math.min(1.15,Math.max(.48,asp*1.18));
   const scrollScale=prefersReducedMotion?1:(.55+.45*ss(0,.1,bp))*(1+.08*Math.sin(bp*Math.PI*4));
+  const t=performance.now()/1000;oven.intensity=1.55+(prefersReducedMotion?0:Math.sin(t*9)*.18+Math.sin(t*23)*.1);
+  steam.forEach(sp=>{const u=sp.userData,l=prefersReducedMotion?.4:(t*.11+u.o)%1;sp.position.set(u.x+Math.sin(l*6+u.o*9)*.18,.55+l*2.1,u.z);sp.scale.setScalar(.45+l*1.1);sp.material.opacity=Math.sin(l*Math.PI)*.2});
+  bread.position.y=prefersReducedMotion?0:Math.sin(t*1.4)*.035;
   grp.scale.setScalar(base*scrollScale);grp.position.y=prefersReducedMotion?0:(1-ss(0,.1,bp))*-1.2;grp.position.x=pointer.x*.09-(W>H?.18:0);
   bread.rotation.y=Math.PI+(prefersReducedMotion?0:bp*Math.PI*3.6)+pointer.x*.11;
   tilt.rotation.x=(prefersReducedMotion?-.08:.38*Math.cos(bp*Math.PI*2)-.08)+pointer.y*.03;tilt.rotation.z=(prefersReducedMotion?0:.1*Math.sin(bp*Math.PI*2))+pointer.x*.025;
@@ -476,7 +621,7 @@ function frame(){
   const ci=Math.min(3,Math.floor(cl((bp-.06)/.88)*4));$('#cnt').textContent='0'+(ci+1)+' / 04';
  }
  panel(qs,P.rev,2.4);
- const mid=sy+60;nav.dataset.t=(sy<tops[1]&&P.hero>.18)||(mid>tops[1]&&mid<tops[1]+hs[1])||mid>document.querySelector('#info').offsetTop?'d':'l';
+ const hit=id=>{const r=document.getElementById(id).getBoundingClientRect();return r.top<=60&&r.bottom>60};nav.dataset.t=(sy<tops[1]&&P.hero>.45)||hit('bread')||hit('pedido')||hit('info')?'d':'l';
  $('#bar').style.width=(sy/(document.documentElement.scrollHeight-vh)*100)+'%';
  requestAnimationFrame(frame)}
 frame();

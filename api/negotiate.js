@@ -22,13 +22,13 @@ function requestedPath(req) {
   if (p === undefined) {
     p = new URL(req.url || '/', 'http://localhost').searchParams.get('p');
   }
-  return '/' + String(p || '').replace(/^\/+/, '');
+  return '/' + String(p || '').replace(/^\/+/, '').slice(0, 512);
 }
 
 module.exports = function handler(req, res) {
   let out;
   try {
-    out = respond({ pathname: requestedPath(req), accept: req.headers && req.headers.accept, readText });
+    out = respond({ pathname: requestedPath(req), accept: req.headers && typeof req.headers.accept === 'string' ? req.headers.accept.slice(0, 2048) : undefined, readText });
   } catch (error) {
     console.error('negotiate failed', error);
     out = {

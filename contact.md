@@ -4,7 +4,7 @@
 
 ## Telefone e WhatsApp
 
-Ligue ou chame no WhatsApp pelo número [(84) 98622-4535](tel:+5584986224535). Pães, bolos e salgados sob encomenda são combinados por esse mesmo número. Se preferir, [abra a conversa no WhatsApp](https://wa.me/5584986224535).
+Ligue ou chame no WhatsApp pelo número [(84) 98622-4535](tel:+5584986224535). Pães, bolos e salgados sob encomenda são combinados por esse mesmo número. Você também pode montar o pedido na [página inicial](https://puro-pao.vercel.app/#pedido) e enviá-lo já escrito pelo WhatsApp. Se preferir, [abra a conversa no WhatsApp](https://wa.me/5584986224535).
 
 ## Endereço
 

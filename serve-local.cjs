@@ -37,9 +37,14 @@ function createServer(root) {
   }
 
   return http.createServer((req, res) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') {
+      res.writeHead(405, { Allow: 'GET, HEAD', 'X-Content-Type-Options': 'nosniff' }).end('Method Not Allowed');
+      return;
+    }
     let pathname;
     try { pathname = decodeURIComponent(new URL(req.url, 'http://localhost').pathname); }
     catch { res.writeHead(400).end('Bad request'); return; }
+    if (pathname.includes('\0') || pathname.length > 512) { res.writeHead(400).end('Bad request'); return; }
 
     const redirect = (to) => { res.writeHead(308, { Location: to }).end(); };
 
@@ -67,7 +72,7 @@ function createServer(root) {
         let body = 'Not found';
         let type = 'text/plain; charset=utf-8';
         try { body = readText('404.html'); type = mime['.html']; } catch { /* sem 404.html */ }
-        res.writeHead(404, { 'Content-Type': type, 'Content-Length': Buffer.byteLength(body) });
+        res.writeHead(404, { 'Content-Type': type, 'Content-Length': Buffer.byteLength(body), 'Vary': 'Accept' });
         res.end(req.method === 'HEAD' ? undefined : body);
         return;
       }
@@ -75,6 +80,10 @@ function createServer(root) {
         'Content-Type': mime[path.extname(target).toLowerCase()] || 'application/octet-stream',
         'Content-Length': stat.size,
         'Cache-Control': 'no-store',
+        'Vary': 'Accept',
+        'X-Content-Type-Options': 'nosniff',
+        'X-Frame-Options': 'DENY',
+        'Referrer-Policy': 'strict-origin-when-cross-origin',
       });
       if (req.method === 'HEAD') { res.end(); return; }
       fs.createReadStream(target).pipe(res);

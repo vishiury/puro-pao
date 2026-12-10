@@ -2,7 +2,7 @@
 
 > Padaria e confeitaria de bairro em Passa e Fica, Rio Grande do Norte. Pães, café da manhã, bolos e doces, salgados e encomendas. A primeira fornada sai às 05:30.
 
-Uma padaria de bairro, feita desde cedo.
+Pão fresquinho, feito para o seu dia.
 
 ## Em poucos números
 
@@ -13,25 +13,25 @@ Uma padaria de bairro, feita desde cedo.
 
 ## Fornada do dia
 
-### Casca dourada
+### Dourado por fora, macio por dentro
 
-Crocante por fora, assada de manhã cedo para chegar quente à mesa.
+Nossos pães saem do forno ao longo do dia, com casca crocante e miolo fofo.
 
-### Forno aceso às 5h30
+### Forno aceso às 05:30
 
-De segunda a sábado, a primeira fornada sai antes do café da manhã.
+De segunda a sábado, a primeira fornada fica pronta bem cedinho; aos domingos, servimos o café da manhã até as 10:00.
 
-### Café da manhã
+### Café passado na hora
 
-Pão fresco, café e preços justos: a maioria das pessoas gasta entre R$ 1 e R$ 20.
+Pão quente, café coado e preço justo: a maioria dos clientes gasta entre R$ 1 e R$ 20 por pessoa.
 
-### Faça sua encomenda
+### Peça pelo site, retire na padaria
 
-Pães, bolos e salgados sob encomenda pelo (84) 98622-4535.
+Monte o pedido no site, sem cadastro, e envie pelo WhatsApp (84) 98622-4535.
 
 ## Do forno à confeitaria
 
-Uma mesa simples e farta, no ritmo de uma padaria de bairro. Veja o que você encontra por aqui.
+Uma mesa simples, farta e sempre quentinha, no ritmo de uma padaria de bairro.
 
 ### Pães
 
@@ -51,7 +51,11 @@ Para o lanche rápido, a qualquer hora em que a padaria estiver aberta.
 
 ### Encomendas
 
-Fale pelo telefone ou WhatsApp e combine o seu pedido.
+Monte o pedido no site e envie pelo WhatsApp, ou combine por telefone.
+
+## Monte seu pedido
+
+Na página inicial, navegue pelas categorias ou busque no cardápio, escolha itens com fotos, monte o cesto, informe nome, retirada ou entrega e horário, e envie. O site abre o WhatsApp da padaria com o pedido já escrito e organizado. Não há pagamento nem cadastro no site: a confirmação de valores e da entrega é feita pelo WhatsApp.
 
 ## O que dizem os clientes
 
